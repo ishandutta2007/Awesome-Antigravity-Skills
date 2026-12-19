@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-09-14T02:25:07.662Z",
-  "total": 349,
+  "generatedAt": "2026-12-19T01:59:05.456Z",
+  "total": 350,
   "skills": [
     {
       "id": "00-andruia-consultant",
@@ -4528,6 +4528,31 @@
         "level"
       ],
       "path": "plugins/haskell-pro/SKILL.md"
+    },
+    {
+      "id": "health-vietnam",
+      "name": "health-vietnam",
+      "description": "Evidence-based clinical calculators, lab result interpretation (SI mmol/L and mg/dL), WHO Asia-Pacific nutrition planning, and 8-language Southeast Asia medical Q&A workflows backed by Health Vietnam's zero-auth Remote MCP server.",
+      "category": "security",
+      "tags": [
+        "health",
+        "vietnam"
+      ],
+      "triggers": [
+        "health",
+        "vietnam",
+        "evidence",
+        "clinical",
+        "calculators",
+        "lab",
+        "result",
+        "interpretation",
+        "si",
+        "mmol",
+        "mg",
+        "dl"
+      ],
+      "path": "plugins/health-vietnam/SKILL.md"
     },
     {
       "id": "helm-chart-scaffolding",

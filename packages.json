@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-14T02:25:07.662Z",
+  "generatedAt": "2026-12-19T01:59:05.456Z",
   "bundles": {
     "core-dev": {
       "description": "Core development skills across languages, frameworks, and backend/frontend fundamentals.",
@@ -90,6 +90,7 @@
         "frontend-security-coder",
         "gdpr-data-handling",
         "graphql-architect",
+        "health-vietnam",
         "hybrid-cloud-architect",
         "k8s-manifest-generator",
         "k8s-security-policies",
