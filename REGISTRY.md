@@ -1,8 +1,8 @@
 # Skill Catalog
 
-Generated at: 2026-09-14T02:25:07.662Z
+Generated at: 2026-12-19T01:59:05.456Z
 
-Total skills: 349
+Total skills: 350
 
 ## architecture (32)
 
@@ -290,7 +290,7 @@ Total skills: 349
 | `test-automator` | Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering. Build scalable testing strategies with a... | automator | automator, test, ai, powered, automation, frameworks, self, healing, tests, quality, engineering, scalable |
 | `unity-developer` | Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, and cross-platform de... | unity | unity, developer, games, optimized, scripts, efficient, rendering, proper, asset, masters, lts, urp |
 
-## security (61)
+## security (62)
 
 | Skill | Description | Tags | Triggers |
 | --- | --- | --- | --- |
@@ -316,6 +316,7 @@ Total skills: 349
 | `frontend-security-coder` | Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns. Use PROACTIVELY for fronte... | frontend, security, coder | frontend, security, coder, secure, coding, specializing, xss, prevention, output, sanitization, client, side |
 | `gdpr-data-handling` | Implement GDPR-compliant data handling with consent management, data subject rights, and privacy by design. Use when building systems that process EU persona... | gdpr, data, handling | gdpr, data, handling, compliant, consent, subject, rights, privacy, building, process, eu, personal |
 | `graphql-architect` | Master modern GraphQL with federation, performance optimization, and enterprise security. Build scalable schemas, implement advanced caching, and design real... | graphql | graphql, architect, federation, performance, optimization, enterprise, security, scalable, schemas, caching, real, time |
+| `health-vietnam` | Evidence-based clinical calculators, lab result interpretation (SI mmol/L and mg/dL), WHO Asia-Pacific nutrition planning, and 8-language Southeast Asia medi... | health, vietnam | health, vietnam, evidence, clinical, calculators, lab, result, interpretation, si, mmol, mg, dl |
 | `incident-responder` | Expert SRE incident responder specializing in rapid problem resolution, modern observability, and comprehensive incident management. Masters incident command... | incident, responder | incident, responder, sre, specializing, rapid, problem, resolution, observability, masters, command, blameless, post |
 | `incident-response-incident-response` | Use when working with incident response incident response | incident, response | incident, response, working |
 | `incident-response-smart-fix` | [Extended thinking: This workflow implements a sophisticated debugging and resolution pipeline that leverages AI-assisted debugging tools and observability p... | incident, response, fix | incident, response, fix, smart, extended, thinking, implements, sophisticated, debugging, resolution, pipeline, leverages |
